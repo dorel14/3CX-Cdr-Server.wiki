@@ -26,7 +26,7 @@ To get started with the 3CX CDR TCP Server, follow these steps:
 
 ## Support
 
-If you encounter any issues or have questions,you can create an issue here [issue tracker](https://github.com/3CX-Cdr-Tcp-Server/issues) 
+If you encounter any issues or have questions,you can create an issue here [issue tracker](https://github.com/dorel14/3CX-Cdr-Tcp-Server/issues) 
 <!------------
 please refer to the [Troubleshooting](Troubleshooting) section .
 ------------>
