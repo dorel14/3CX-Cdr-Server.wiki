@@ -20,9 +20,9 @@ The 3CX CDR TCP Server is designed to simplify the process of retrieving CDRs fr
 
 To get started with the 3CX CDR TCP Server, follow these steps:
 
-1. [Installation](01 - Installation) - Learn how to install the application on your system.
-2. [Configuration](02 - Configuration) - Configure the application to connect to your 3CX server and set up your desired output format.
-3. [Usage](03 - Usage.md) - Start the application and begin retrieving CDRs from 3CX.
+1. [Installation](01-Installation.md) - Learn how to install the application on your system.
+2. [Configuration](02-Configuration.md) - Configure the application to connect to your 3CX server and set up your desired output format.
+3. [Usage](03-Usage.md) - Start the application and begin retrieving CDRs from 3CX.
 
 ## Support
 
