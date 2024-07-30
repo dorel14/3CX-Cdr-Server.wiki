@@ -1,10 +1,10 @@
-# 3CX CDR TCP Server
+# 3CX CDR Server
 
-Welcome to the wiki for the 3CX CDR TCP Server! This application is a tool that allows you to retrieve Call Data Records (CDRs) from the 3CX phone system over a TCP connection.
+Welcome to the wiki for the 3CX CDR Server! This application is a tool that allows you to retrieve Call Data Records (CDRs) from the 3CX phone system over a TCP/FTP/SCP connection.
 
 ## Overview
 
-The 3CX CDR TCP Server is designed to simplify the process of retrieving CDRs from your 3CX installation. It establishes a TCP connection to the 3CX server and listens for incoming CDR data, which it then processes and stores in a format of your choice (e.g., CSV, JSON, or a database).
+The 3CX CDR Server is designed to simplify the process of retrieving CDRs from your 3CX installation. It establishes a TCP/FTP/SCP connection to the 3CX server and listens for incoming CDR data or look at CDR files, which it then processes and stores in a postgresql database.
 
 ## Features
 
@@ -18,7 +18,7 @@ The 3CX CDR TCP Server is designed to simplify the process of retrieving CDRs fr
 
 ## Getting Started
 
-To get started with the 3CX CDR TCP Server, follow these steps:
+To get started with the 3CX CDR Server, follow these steps:
 
 1. [Installation](01-Installation.md) - Learn how to install the application on your system.
 2. [Configuration](02-Configuration.md) - Configure the application to connect to your 3CX server and set up your desired output format.
@@ -26,7 +26,7 @@ To get started with the 3CX CDR TCP Server, follow these steps:
 
 ## Support
 
-If you encounter any issues or have questions,you can create an issue here [issue tracker](https://github.com/dorel14/3CX-Cdr-Tcp-Server/issues) 
+If you encounter any issues or have questions,you can create an issue here [issue tracker](https://github.com/dorel14/3CX-Cdr-Server/issues) 
 <!------------
 please refer to the [Troubleshooting](Troubleshooting) section .
 ------------>
