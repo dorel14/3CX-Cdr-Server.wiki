@@ -44,83 +44,81 @@
 
 ## .env configuration
 
-1. Copy .env_template file and rename it to .env
+1. Copy .env_template file and rename it to .env  
+    ```bash
+   cp .env_template .env
+   ```
 2. Open the newly create file
 3. Commplete the differents parameters :
    
-TZ informations can be found [here](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)  
-TZ=Europe/Paris
+   1. TZ (Timezone):
+
+      + Sets the timezone for the application
+      + Example: TZ=Europe/Paris
+      + Find a list of valid timezones here: https://en.wikipedia.org/wiki/+ list_of_tz_database_time_zones  
+  
+   2. LOCALE_LANGUAGE:
+
+      + Sets the locale for translating day of week
+      + Example: LOCALE_LANGUAGE=fr_FR
+      + More information on locales: https://docs.oracle.com/cd/E23824_01/html/E26033/glset.html
+   
+   3. Docker network configuration:
+
+      + DOCKER_SUBNET: Sets the subnet for Docker network
+      + DOCKER_GATEWAY: Sets the gateway for Docker network
+      + Example: DOCKER_SUBNET=172.18.0.0/24, DOCKER_GATEWAY=172.18.0.1
+      + Learn more about Docker networking: https://docs.docker.com/network/
+
+   4. Database information:
+
+      + POSTGRES_USER: PostgreSQL username
+      +  POSTGRES_PASSWORD: PostgreSQL password
+      + POSTGRES_SERVER: PostgreSQL server address
+      + POSTGRES_PORT: PostgreSQL server port
+      + POSTGRES_DB: PostgreSQL database name
+   
+   5. PgAdmin information:
+
+      + PGADMIN_DEFAULT_EMAIL: Default email for PgAdmin login
+      + PGADMIN_DEFAULT_PASSWORD: Default password for PgAdmin login
+
+   6. Grafana information:
+
+      + GF_SECURITY_ADMIN_PASSWORD: Sets the admin password for Grafana
+      + Default Grafana credentials: https://grafana.com/docs/grafana/latest/setup-grafana/sign-in-to-grafana/
+
+   7. Server type:
+
+      + SERVER_TYPE: Choose between FTP, SFTP, or TCP
+   
+   8. FTP/SFTP configuration:
+
+      + FTP_3CX_HOST: FTP/SFTP server hostname
+      + FTP_3CX_PORT: FTP/SFTP server port
+      +  FTP_3CX_LOGIN: FTP/SFTP username
+      + FTP_3CX_PASSWORD: FTP/SFTP password
+      + FTP_3CX_SRVDIR: FTP/SFTP server directory
+      
+   
+   9. File handling configuration:
+
+      + 3CX_FILES_INTERVAL: Interval for checking new files (in seconds)
+      + 3CX_FILES_ARCHIVE_OR_DELETE: Choose between ARCHIVE or DELETE for file handling
+      + LOCAL_CDR_FOLDER_ARCHIVE: Local folder for archiving CDR files
+      + 3CX_FILEEXT: File extension for 3CX CDR files
+    
+   10. SCP configuration:
+
+       - SCP_3CX_HOST: SCP server hostname
+       - SCP_3CX_PORT: SCP server port
+       - SCP_3CX_LOGIN: SCP username
+       - SCP_3CX_PASSWORD: SCP password
+       - SCP_3CX_SRVDIR: SCP server directory
 
 
-Locales informations to make app translate day of week  
-LOCALE_LANGUAGE=fr_FR
 
-Docker network subnet , if you need to set up somethong else standard subnet   
-DOCKER_SUBNET=172.18.0.0/24  
-DOCKER_GATEWAY=172.18.0.1
-
-Db informations  
-POSTGRES_USER=  
-POSTGRES_PASSWORD=  
-POSTGRES_SERVER=  
-POSTGRES_PORT=  
-POSTGRES_DB= 
-
-
-PG Admin informations: this will be you default login and password for pgadmin  
-PGADMIN_DEFAULT_EMAIL=  
-PGADMIN_DEFAULT_PASSWORD=
-
-Grafana informations same thing here , you can set up your new admin password , if not set up here , it wil be set to default grafana password available [here](https://grafana.com/docs/grafana/latest/setup-grafana/sign-in-to-grafana/)  
-
-GF_SECURITY_ADMIN_PASSWORD=
-
-These parameter let you choose your prefered server type (FTP - SFTP - TCP) 
-SERVER_TYPE=SFTP  
-
-If FTP or SFTP , you need to set these informations  
-FTP_3CX_HOST=  
-FTP_3CX_PORT=  
-FTP_3CX_LOGIN=  
-FTP_3CX_PASSWORD=    
-FTP_3CX_SRVDIR=  
-
-
-
-3CX_FILES_INTERVAL= 60  => Set the interval in which ftp client will look at the server for new files  
-3CX_FILES _ARCHIVE_OR_DELETE=ARCHIVE  Set to ARCHIVE if you want the files on FTP SERVER to be renamed with à .old or set to DELETE if you want to delete files on FTP SERVER  
-
-If you set a private key for SFTP client  
-FTP_3CX_PRIVATE_KEY_PATH=  
-
-If TCP , you need to set informations in #3cx TCP Server port  
-If SCP , you need to set informations in #3cx SCP informations  
-
-SCP_3CX_HOST=  
-SCP_3CX_PORT=  
-SCP_3CX_LOGIN=  
-SCP_3CX_PASSWORD=  
-SCP_3CX_SRVDIR='/test_docker'
-
-If you set a private key for SFTP client  
-SCP_3CX_PRIVATE_KEY_PATH=  
-SCP_3CX_PRIVATE_KEY_PASSWORD=  
-
-#Set the interval in which ftp client will look at the server for new files
-SCP_3CX_INTERVAL=60
-
-#Set to ARCHIVE if you want the files on FTP SERVER to be renamed with à .old
-#Set to DELETE if you want to delete files on FTP SERVER
-SCP_3CX_ARCHIVE_OR_DELETE=ARCHIVE 
-
-#CDR folder on local server where to archives CDR files 
-LOCAL_CDR_FOLDER_ARCHIVE=
-
-#3CX CDR file extension
-3CX_FILEEXT=*.csv
-
-#CDR folder on local server where to archives CDR files 
-LOCAL_CDR_FOLDER_ARCHIVE=
+These parameters allow you to customize the application's behavior, set up connections to various services, and configure file handling options.
 
 
 

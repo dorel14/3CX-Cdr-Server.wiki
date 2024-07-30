@@ -69,9 +69,7 @@ cd 3CX-Cdr-Tcp-Server
 ```
 ## Create .env File
  1. In the project directory, you will find a file named `.env_template`.
- 2. Create a new file named `.env` by copying the contents of `.env_template`:
-   ```bash
-   cp .env_template .env
-   ```
+ 2. Create a new file named `.env` by copying the contents of `.env_template`:  
+   ```bash cp .env_template .env  ```
 
-1. Open the .env file in a text editor and update the values according to your environment settings. This file contains configuration variables required for the project to run correctly. [Configuration](Configuration.md)
+1. Open the .env file in a text editor and update the values according to your environment settings. This file contains configuration variables required for the project to run correctly. [Configuration](02-Configuration.md)
