@@ -2,7 +2,7 @@
 
 ## Webapp
 
-Webapp is available at: <http://localhost/app> or htt://NGINX_SERVER_NAME/app
+Webapp is available at: <http://localhost/webapp> or htt://NGINX_SERVER_NAME/webapp
 
 You can import extensions and queues via csv files.
 Acces in on the left sidebar in 3cx parameters menu
