@@ -41,6 +41,11 @@ Common Issues and Solutions
    + Logs are avaialble trought docker logs  
       ```bash docker logs --follow + container name ```
     or in the projectFolder/logs
+10. Access to web pages 
+    + If you can not access to web pages, 
+      + Check if you have a firewall or proxy blocking the access.
+      + Check if ${WEB_SERVER_NAME} is correctly set in .env file
+      + Check if ${WEB_SERVER_NAME} can be resolved by your DNS or set up you host file
 
-10. Support Resources
+11. Support Resources
  + You can create issues [here](https://github.com/3CX-Cdr-Tcp-Server/issues)
